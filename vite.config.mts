@@ -2,7 +2,7 @@ import { defineConfig } from 'vite'
 // Geteiltes Plugin wie in labathome/sensact: inlined JS+CSS in eine einzige index.html und entfernt
 // Leerzeichen (auch in Lit-Templates). Zusaetzlich liegt eine Brotli-Kopie daneben -- als
 // index.html.br, damit Webserver sie vorkomprimiert ausliefern koennen (nginx: brotli_static on).
-import { singleFileFirmwareAssetPlugin } from "@klaus-liebler/vite-firmware-single-file"
+import { singleFileFirmwareAssetPlugin } from "@rto5s/vite-firmware-single-file"
 import { execSync } from "node:child_process"
 import fs from "node:fs"
 

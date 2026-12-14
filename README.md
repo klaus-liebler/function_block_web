@@ -64,7 +64,7 @@ npm run dev      # lokaler Dev-Server
 npm run build    # -> dist/
 ```
 
-Wie in labathome und sensact baut das geteilte Plugin `@klaus-liebler/vite-firmware-single-file`
+Wie in labathome und sensact baut das geteilte Plugin `@rto5s/vite-firmware-single-file` (aus `rto5s/web/packages`)
 alles zu einer einzigen Datei: JS und CSS werden in `index.html` eingebettet, Leerzeichen entfernt
 (auch in Lit-Templates). `dist/` enthält danach nur
 

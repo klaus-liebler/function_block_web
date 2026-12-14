@@ -18,7 +18,7 @@
     "lit-html": "^3.2.1"
   },
   "devDependencies": {
-    "@klaus-liebler/vite-firmware-single-file": "file:../npm-packages/@klaus-liebler/vite-firmware-single-file",
+    "@rto5s/vite-firmware-single-file": "file:../rto5s/web/packages/vite-firmware-single-file",
     "typescript": "^5.7.0",
     "vite": "^6.0.11"
   }
